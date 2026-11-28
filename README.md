@@ -12,8 +12,8 @@ running:
 
     cabal install twee -fllvm
 
-If you really want the latest unstable version, run
-`cabal install src/ .` in this repository. 
+If you really want the latest unstable version, go to
+https://codeberg.org/nick8325/twee and follow the instructions there.
 
 Afterwards, run `twee nameofproblem.p`. The problem should be in TPTP
 format (http://www.tptp.org). You can find a few examples in the
